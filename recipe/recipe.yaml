@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.5.0"
+  version: "5.7.0"
 
 package:
   name: hazelcast-python-client
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/hazelcast-python-client/hazelcast_python_client-${{ version }}.tar.gz
-  sha256: dc8d7c1f494e02994238759ad45a9d9d54a569b8e12f198a0efa6e192774b16d
+  sha256: 79e7c6e77453e53af29bb2454504e1b8d3a422527813116ee44379c18ee9849f
 
 build:
   number: 0
